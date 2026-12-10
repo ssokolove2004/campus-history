@@ -13,7 +13,7 @@ start:                                   # the year your story begins, shown on 
 # Leave this line as it is.
 layout: essay
 ---
-Football has been an importat part of the Universtiy of New Mexico's hisotry for many years. Today the Universty Stadium is known as the home to the New Mexico Lobos, where students, alimni and fans come together to support their team. however, football at UNM did not alwways look the way it does today. Before University Stadium opened in 1960, the Lobos played their home games at University Field and later at Zimmerman Field. Official Athletics Website The move to University Stadium marked a turning point in UNM football history and helped shape the game-day experience fans know today.
+Football has been an importat part of the Universtiy of New Mexico's hisotry for many years. Today the Universty Stadium is known as the home to the New Mexico Lobos, where students, alimni and fans come together to support their team. however, football at UNM did not alwways look the way it does today. Before University Stadium opened in 1960, the Lobos played their home games at University Field and later at Zimmerman Field. The move to University Stadium marked a turning point in UNM football history and helped shape the game-day experience fans know today.
 
 
 
