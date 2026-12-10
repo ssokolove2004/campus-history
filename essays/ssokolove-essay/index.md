@@ -94,11 +94,7 @@ Before University Stadium opened, the Lobos played at Zimmerman Field in the mid
 
 University Stadium also gives people in Albuquerque a way to take part in university life. For students, attending a game can mean getting together with friends, joining the Howl Raisers student section, and cheering for their classmates. For alumni and local fans, a home game can be a reason to return to campus or spend time with family. The 2025 Rio Grande Rivalry game is a good example. When the Lobos hosted New Mexico State, 37,440 fans filled the stadium for its first sellout since 2007. People came to support both schools, and the turnout showed how much interest a matchup between two New Mexico universities could generate. The rivalry gives fans a tradition to share across generations, even as the players and coaches change. Official Athletics Website
 
-The stadium’s role in the New Mexico Bowl also connects its history to the city. In December 2006, University Stadium hosted the first New Mexico Bowl, with the Lobos playing San José State in front of more than 34,000 fans. That event gave Albuquerque a place in the college football postseason and brought a different kind of game to the same field where UNM played its regular home schedule. The stadium’s ability to host both an in-state rivalry and a postseason game helps explain why it matters to Albuquerque as a place for major events. 2023 Records Book
-
-The stadium’s age also raises questions about its future. UNM has updated the playing surface and installed a new video board over the years, but the university has identified remaining accessibility and infrastructure needs. Those needs matter because the stadium’s value depends in part on who can attend and take part in the experience. Improvements to seating, entrances, and restrooms can help future generations use a place that has been part of Albuquerque for decades. From the former football field where students now walk to class to the South Campus stadium where fans still gather, the history of Lobo football is visible in how people use UNM today
-
-{% capture bibliography %}
+ bibliography %}
 - Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
 - Replace this with your second source.
 - Replace this with your third source.
