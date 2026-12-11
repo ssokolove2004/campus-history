@@ -34,34 +34,7 @@ University Stadium, home of the University of New Mexico Lobos, represents an im
 
 Before that, the team played at Zimmerman Field on Central Campus. Moving to a larger stadium on South Campus gave the Lobos more room for fans and opened up space for academic buildings on Central Campus. The stadium cost about $4 million to build, according to a City of Albuquerque report. The Lobos played their first game there on September 17, 1960, and beat the University of Mexico 77-6. Before the 2001 season, UNM spent $3.5 million to expand the north end and add more than 5,700 seats. In 2004, UNM received another $2 million in state funding for improvements such as restrooms, concession stands, and ticket booths. The school switched from natural grass to artificial turf in 2012 and installed a new video board in 2013 that cost about $1.5 million.In 2006, University Stadium hosted the first New Mexico Bowl, giving fans another reason to come to Albuquerque for a game. The stadium became a venue for postseason college football as well as a home for the Lobos.
 
-<!-- Carousel: use when you have three or more images that belong together but do not
-     each need their own paragraph. Images are split on commas, captions on the | character.
-     Carousel captions are plain text: Markdown links will NOT work here, so write out
-     the collection name and box number instead of linking. -->
-
-{% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
-%}
-
-{% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
-%}
-
-{% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
-%}
-
-{% include images/carousel.html
-  images=images
-  headers=headers
-  captions=captions
-%}
+![universty stadium](OTP-2.webp)
 
 Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
