@@ -4,7 +4,7 @@ title: Football UNM
 author: Sarea Sokolove 
 category: Sports                  # change to a category from the student guide
 header-image:  football.jpeg
-header-caption: Replace with where your header image came from. Plain text only, no links.
+header-caption: old photo of the football staudim 
 
 # Fill these in later, once your research is under way.
 card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
