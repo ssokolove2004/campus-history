@@ -3,7 +3,7 @@
 title: Football UNM 
 author: Sarea Sokolove 
 category: Sports                  # change to a category from the student guide
-header-image: 
+header-image:  football.jpeg
 header-caption: Replace with where your header image came from. Plain text only, no links.
 
 # Fill these in later, once your research is under way.
@@ -99,4 +99,4 @@ The history of University Stadium matters because it shows how the University of
 {% include typography/bibliography.html
   title="Bibliography"
   content=bibliography
-%}
+%}endcapture %} 
