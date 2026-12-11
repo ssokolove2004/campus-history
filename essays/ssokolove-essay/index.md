@@ -8,7 +8,7 @@ header-caption: old photo of the football staudim
 
 # Fill these in later, once your research is under way.
 card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:                                   # the year your story begins, shown on the map
+start:   1884                                # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
@@ -29,7 +29,7 @@ University Stadium, home of the University of New Mexico Lobos, represents an im
 {% include images/figure.html
   class="img-center"
   width="100%"
-  i found this picture online of the layout of the footballl studaim and what they had a vision for
+ this image shows the proposed layout
   image-path="sample-archive-photo.jpg"
 %}
 
