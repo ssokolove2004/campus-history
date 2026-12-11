@@ -90,13 +90,9 @@ Explain what the document says, what it does not say, and how it fits the story.
 ## Why This History Matters
 The history of University Stadium matters because it shows how the University of New Mexico grew and how Lobo football became part of life in Albuquerque. Since the stadium opened in 1960, generations of students, alumni, and local fans have gathered there to support the Lobos. Looking at the stadium’s history also helps explain how UNM’s campus changed. The decision to move football from Central Campus to South Campus shaped where students take classes today and where the wider community gathers for some of the university’s biggest events. University Stadium also gives people in Albuquerque a way to take part in university life. For students, attending a game can mean getting together with friends, joining the Howl Raisers student section, and cheering for their classmates. For alumni and local fans, a home game can be a reason to return to campus or spend time with family. The 2025 Rio Grande Rivalry game is a good example. When the Lobos hosted New Mexico State, 37,440 fans filled the stadium for its first sellout since 2007. People came to support both schools, and the turnout showed how much interest a matchup between two New Mexico universities could generate. The rivalry gives fans a tradition to share across generations, even as the players and coaches change. 
 
- bibliography % 
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
-{% endcapture %}
-{% capture bibliography %}
-{% include typography/bibliography.html
-  title="Bibliography"
-  content=bibliography
-%}endcapture %
+ ## bibliography 
+- https://golobos.com/
+- https://grokipedia.com/page/zimmerman_field
+- https://www.elmelaab.net/albuquerque-football-stadium/
+
+ 
