@@ -29,7 +29,7 @@ University Stadium, home of the University of New Mexico Lobos, represents an im
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
+  i found this picture online of the layout of the footballl studaim and what they had a vision for
   image-path="sample-archive-photo.jpg"
 %}
 
