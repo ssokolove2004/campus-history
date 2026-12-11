@@ -40,20 +40,11 @@ Before that, the team played at Zimmerman Field on Central Campus. Moving to a l
 
 ## Evidence
 
-Use this section to show readers a document, not just a photograph. Scanned letters, meeting minutes, ledgers, clippings, and blueprints all reward close looking, and they prove you spent time in the boxes.
+This one Histrocal document is important becuase it gives us an undertstanding of the development of Universtay Stadium and how much it had changed over the years. Newspaper articles can help explain why the university needed a new football stadium. 
 
-<!-- Portrait documents are the exception to the full-width rule. A tall scan at 100%
-     is over 1200px tall and swallows the screen, so center it and leave it near 55%.
-     Keep it centered, not floated. -->
 
-{% include images/figure.html
-  class="img-center"
-  width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
-%}
 
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
+
 
 ## Why This History Matters
 The history of University Stadium matters because it shows how the University of New Mexico grew and how Lobo football became part of life in Albuquerque. Since the stadium opened in 1960, generations of students, alumni, and local fans have gathered there to support the Lobos. Looking at the stadium’s history also helps explain how UNM’s campus changed. The decision to move football from Central Campus to South Campus shaped where students take classes today and where the wider community gathers for some of the university’s biggest events. University Stadium also gives people in Albuquerque a way to take part in university life. For students, attending a game can mean getting together with friends, joining the Howl Raisers student section, and cheering for their classmates. For alumni and local fans, a home game can be a reason to return to campus or spend time with family. The 2025 Rio Grande Rivalry game is a good example. When the Lobos hosted New Mexico State, 37,440 fans filled the stadium for its first sellout since 2007. People came to support both schools, and the turnout showed how much interest a matchup between two New Mexico universities could generate. The rivalry gives fans a tradition to share across generations, even as the players and coaches change. 
