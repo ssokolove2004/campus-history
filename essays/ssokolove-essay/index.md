@@ -95,7 +95,7 @@ The history of University Stadium matters because it shows how the University of
 - Replace this with your second source.
 - Replace this with your third source.
 {% endcapture %}
-
+{% capture bibliography %}
 {% include typography/bibliography.html
   title="Bibliography"
   content=bibliography
