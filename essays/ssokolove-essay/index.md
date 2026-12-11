@@ -26,14 +26,9 @@ University Stadium, home of the University of New Mexico Lobos, represents an im
      image-path is just the filename: upload your images into this essay's folder,
      next to index.md. -->
 
-{% include images/figure.html
-  class="img-center"
-  width="100%"
- this image shows the proposed layout
-  image-path="sample-archive-photo.jpg"
-%}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
+
+ ![outline of football stadium](layout.jpeg) 
 
 ## What Changed
 
