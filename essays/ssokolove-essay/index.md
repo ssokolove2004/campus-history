@@ -19,7 +19,7 @@ Football has been an importat part of the Universtiy of New Mexico's hisotry for
 
 ## Main Story
 
-University Stadium, home of the University of New Mexico Lobos, represents an important part of the university’s athletic history. Since opening in 1960, it has hosted football games and brought together students, alumni, and local supporters. Its history shows how a sports facility can become part of a university’s identity through memorable games, improvements, and shared traditions. Before University Stadium opened, Lobo football had already occupied other locations. UNM’s athletics records identify University Field as the team’s home from 1892 through 1937 and Zimmerman Field from 1938 through 1959. These earlier fields were on the main campus, where academic buildings such as Ortega Hall, the Humanities Building, and Woodward Hall now stand. The move to University Stadium in 1960 marked a new chapter in the program’s history and changed where supporters gathered to watch the Lobos play. 
+University Stadium, home of the University of New Mexico Lobos, represents an important part of the university's athletic history. Since opening in 1960, it has hosted football games and brought together students, alumni, and local supporters. Its history shows how a sports facility can become part of a university’s identity through memorable games, improvements, and shared traditions. Before University Stadium opened, Lobo football had already occupied other locations. UNM’s athletics records identify University Field as the team’s home from 1892 through 1937 and Zimmerman Field from 1938 through 1959. These earlier fields were on the main campus, where academic buildings such as Ortega Hall, the Humanities Building, and Woodward Hall now stand. The move to University Stadium in 1960 marked a new chapter in the program’s history and changed where supporters gathered to watch the Lobos play. 
 
 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
@@ -99,4 +99,4 @@ The history of University Stadium matters because it shows how the University of
 {% include typography/bibliography.html
   title="Bibliography"
   content=bibliography
-%}endcapture %} 
+%}endcapture %
