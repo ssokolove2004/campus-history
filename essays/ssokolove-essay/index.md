@@ -40,9 +40,9 @@ Before that, the team played at Zimmerman Field on Central Campus. Moving to a l
 
 ## Evidence
 
-This one Histrocal document is important becuase it gives us an undertstanding of the development of Universtay Stadium and how much it had changed over the years. Newspaper articles can help explain why the university needed a new football stadium. 
+This one Histrocal document is important becuase it gives us an undertstanding of the development of Universtay Stadium and how much it had changed over the years. Newspaper articles can help explain why the university needed a new football stadium.there are not many histrocal documents but i found this and it gives a good idea of the proces.  
 
-
+![Histrocal document](./OIP-4.webp)
 
 
 
