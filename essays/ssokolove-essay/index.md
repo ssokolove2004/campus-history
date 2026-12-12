@@ -7,8 +7,8 @@ header-image:  football.jpeg
 header-caption: old photo of the football staudim 
 
 # Fill these in later, once your research is under way.
-card-description: Replace this with two sentences that summarize the story your essay tells and why it matters.
-start:   1884                                # the year your story begins, shown on the map
+card-description: History of Football at the universty of New Mexico 
+start:   1960                              # the year your story begins, shown on the map
 
 # Leave this line as it is.
 layout: essay
